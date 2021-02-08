@@ -12,6 +12,7 @@ Methods ? Function ??
 * getSize() : int
 * isEmpty() : boolean
 * isFull() : boolean
-##Developer
+
+## Developer
 * writePointer
 * readPointer
